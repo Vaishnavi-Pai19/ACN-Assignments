@@ -1,0 +1,25 @@
+total_time: 0.071508 s
+latency: 0.000964 s
+download_MB: 100.00 MB
+throughput_MBps: 1398.44 MB/s
+
+total_time: 0.069125 s
+latency: 0.000796 s
+download_MB: 100.00 MB
+throughput_MBps: 1446.65 MB/s
+
+total_time: 0.067346 s
+latency: 0.000785 s
+download_MB: 100.00 MB
+throughput_MBps: 1484.87 MB/s
+
+total_time: 0.050417 s
+latency: 0.000892 s
+download_MB: 100.00 MB
+throughput_MBps: 1983.46 MB/s
+
+total_time: 0.077329 s
+latency: 0.001028 s
+download_MB: 100.00 MB
+throughput_MBps: 1293.18 MB/s
+

@@ -1,0 +1,4 @@
+total_time: %{time_total}\n
+latency: %{time_starttransfer}\n
+download_MB: %{size_download}\n
+throughput_MBps: %{speed_download}\n\n
